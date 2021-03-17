@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+                    MODIFIED BSD LICENSE
+ ***** BEGIN LICENSE BLOCK *****
+
+    Copyright (c) 2011, 2012, 2013, 2014, 2015, 2016 Dassault Aviation
+    All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are met:
+    1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+    2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+    3. All advertising materials mentioning features or use of this software
+    must display the following acknowledgement:
+    This product includes software developed by the <organization>.
+    4. Neither the name of the <organization> nor the
+    names of its contributors may be used to endorse or promote products
+    derived from this software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY <COPYRIGHT HOLDER> ''AS IS'' AND ANY
+    EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+    WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+    DISCLAIMED. IN NO EVENT SHALL <COPYRIGHT HOLDER> BE LIABLE FOR ANY
+    DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+    (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+    LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+    ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+    (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+    DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ ***** END LICENSE BLOCK *****/
+
+    Please contact Dassault Aviation, 9 Rond-Point des Champs Elysees, 75008 Paris,
+    France if you need additional information.
+    Alternatively if you have any questions about this project, you can visit
+    the project website at the project page on http://j661.sourceforge.net
+-->
+<arincDataTypes version="4.22" classpath="arinc661.common.model.xml.XMLType" >
+   <dataType name="bool" baseType="bool" size="8" />
+   <dataType name="endFlag" baseType="bool" size="8" />
+   <dataType name="uchar" baseType="uchar" size="8" />
+   <dataType name="char" baseType="char" size="8" />
+   <dataType name="colorId" baseType="uchar" size="8" isPrimitive="false" />
+   <dataType name="fontId" baseType="uchar" size="8" isPrimitive="false" />
+   <dataType name="sourceRef" baseType="ushort" size="16" />
+   <dataType name="freqIndex" baseType="uchar" size="8" isPrimitive="false"/>
+   <dataType name="blinkId" baseType="uchar" size="8" isPrimitive="false" />
+   <dataType name="ushort" baseType="ushort" size="16" />
+   <dataType name="short" baseType="short" size="16" />
+   <dataType name="symbolId" baseType="ushort" size="16" isPrimitive="false" />
+   <dataType name="widgetIdRef" baseType="ushort" size="16" isPrimitive="false" />
+   <dataType name="pictureId" baseType="ushort" size="16" isPrimitive="false"  />
+   <dataType name="widgetId" baseType="ushort" size="16" isPrimitive="false" />
+   <dataType name="styleSet" baseType="ushort" size="16" />
+   <dataType name="widgetType" baseType="ushort" xml="false" size="16" />
+   <dataType name="symbolType" baseType="ushort" size="16" />
+   <dataType name="parentId" baseType="ushort" xml="false" size="16" />
+   <dataType name="lineStyleId" baseType="ushort" size="16" isPrimitive="false" />
+   <dataType name="clipId" baseType="ushort" size="16" isPrimitive="false"/>
+   <dataType name="connectorId" baseType="ushort" size="16" isPrimitive="false"/>
+   <dataType name="runtimeParam" baseType="ushort" size="16" isPrimitive="false"/>
+   <dataType name="runtimeParamOrUShort" baseType="ushort" size="16" isPrimitive="false"/>
+   <dataType name="ulong" baseType="ulong" size="32" alignment="32" />
+   <dataType name="long" baseType="long" size="32" alignment="32" />
+   <dataType name="float" baseType="float" size="32" alignment="32" />
+   <dataType name="fr1" baseType="float" size="16" min="0." max="1."/>
+   <dataType name="fr180" baseType="float" size="32" alignment="32" min="-180" max="180"/>
+   <dataType name="fr32768" baseType="float" size="32" alignment="32" min="0" max="32768"/>
+   <dataType name="scaledInt" baseType="float" size="32" alignment="32" />
+   <dataType name="string" baseType="string" size="32" pad="32" />
+   <dataType name="url" baseType="string" size="32" pad="32" />
+   <dataType name="cplxString" baseType="cplxString" size="32" pad="32" alignment="32" />
+   <dataType name="boolArray" baseType="boolArray" size="32" cellType="bool" isArray="true" pad="32" />
+   <dataType name="ucharArray" baseType="charArray" size="32" cellType="uchar" isArray="true" pad="32" />
+   <dataType name="charArray" baseType="charArray" size="32" cellType="char" isArray="true" pad="32" />
+   <dataType name="pictureArray" baseType="shortArray" size="32" cellType="pictureId" isArray="true" pad="32" />
+   <dataType name="ushortArray" baseType="shortArray" size="32" cellType="ushort" isArray="true" alignment="32" pad="32" />
+   <dataType name="shortArray" baseType="shortArray" size="32" cellType="short" isArray="true" alignment="32" pad="32" />
+   <dataType name="symbolArray" baseType="shortArray" size="32" cellType="symbolId" isArray="true" pad="32" />
+   <dataType name="widgetIDArray" baseType="shortArray" size="32" cellType="widgetId" isArray="true" pad="32" />
+   <dataType name="longArray" baseType="longArray" size="32" cellType="long" isArray="true" alignment="32" />
+   <dataType name="ulongArray" baseType="longArray" size="32" cellType="ulong" isArray="true" alignment="32" />
+   <dataType name="fr180Array" baseType="floatArray" size="32" cellType="fr180" isArray="true" alignment="32" />
+   <dataType name="stringArray" baseType="stringArray" size="32" cellType="string" isArray="true" pad="32" />
+   <dataType name="longlongArray" baseType="longArray" size="32" isArray="true" cellType="long" alignment="32" />
+   <dataType name="floatfloatArray" baseType="floatArray" size="32" isArray="true" cellType="float" alignment="32" />
+   <dataType name="bufferStruct" baseType="structureBuffer" size="32" isArray="true" alignment="32" />
+   <dataType name="bufferOfParam" baseType="paramBuffer" size="32" isArray="true" alignment="32" />
+   <dataType name="bufferArray" baseType="bufferArray" size="32" isArray="true" alignment="32" hasInternalSize="true" />
+   <dataType name="bufferOfHorzItems" baseType="mapItemsBuffer" size="32" isArray="true" alignment="32" />
+   <dataType name="bufferOfVertItems" baseType="mapItemsBuffer" size="32" isArray="true" alignment="32" />
+   <dataType name="bufferOf3DItems" baseType="mapItemsBuffer" size="32" isArray="true" alignment="32" />
+   <dataType name="void" baseType="reference" size="32" />
+   <dataType name="word" baseType="word" size="32" alignment="32" />
+   <dataType name="bcd"  baseType="bcd" size="64" alignment="32" />
+   <dataType name="defaultStyles" baseType="defaultStyles" size="96" />
+</arincDataTypes>

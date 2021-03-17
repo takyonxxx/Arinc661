@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<a661_df name="WidgetSet1" library_version="0" supp_version="0">
+    <model>
+        <prop name="ApplicationId" value="1"/>
+    </model>
+    <a661_layer name="Layer1">
+        <model>
+            <prop name="LayerId" value="1"/>
+            <prop name="ContextNumber" value="0"/>
+            <prop name="Height" value="1040"/>
+            <prop name="Width" value="1920"/>
+        </model>
+        <a661_widget name="container" type="A661_PANEL">
+            <model>
+                <prop name="WidgetIdent" value="0"/>
+                <prop name="Enable" value="A661_TRUE"/>
+                <prop name="Visible" value="A661_TRUE"/>
+                <prop name="PosX" value="0"/>
+                <prop name="PosY" value="0"/>
+                <prop name="SizeX" value="1920"/>
+                <prop name="SizeY" value="1040"/>
+                <prop name="Filled" value="A661_TRUE"/>
+                <prop name="FillIndex" value="black"/>
+                <prop name="StyleSet" value="0"/>
+            </model>
+            <a661_widget name="turn_indicator" type="A661_USER_WIDGET_TC">
+                <model>
+                    <prop name="WidgetIdent" value="2"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="51"/>
+                    <prop name="PosY" value="363"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="TurnRate" value="0"/>
+                    <prop name="SlipSkid" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="nav" type="A661_USER_WIDGET_NAV">
+                <model>
+                    <prop name="WidgetIdent" value="8"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="432"/>
+                    <prop name="PosY" value="12"/>
+                    <prop name="SizeX" value="515"/>
+                    <prop name="SizeY" value="515"/>
+                    <prop name="Heading" value="0"/>
+                    <prop name="HeadingBug" value="0"/>
+                    <prop name="Course" value="0"/>
+                    <prop name="Bearing" value="0"/>
+                    <prop name="DevH" value="0"/>
+                    <prop name="Distance" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="air_speed" type="A661_USER_WIDGET_ASI">
+                <model>
+                    <prop name="WidgetIdent" value="4"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="954"/>
+                    <prop name="PosY" value="691"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="AirSpeed" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="gp_rectangle_14" type="A661_GP_RECTANGLE">
+                <model>
+                    <prop name="WidgetIdent" value="14"/>
+                    <prop name="Anonymous" value="A661_FALSE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="1331"/>
+                    <prop name="PosY" value="35"/>
+                    <prop name="SizeX" value="558"/>
+                    <prop name="SizeY" value="956"/>
+                    <prop name="StyleSet" value="0"/>
+                    <prop name="ColorIndex" value="yellow"/>
+                    <prop name="Filled" value="A661_TRUE"/>
+                    <prop name="FillIndex" value="darkgreen"/>
+                    <prop name="Halo" value="A661_FALSE"/>
+                </model>
+                <a661_widget name="push_button_11" type="A661_PUSH_BUTTON">
+                    <model>
+                        <prop name="WidgetIdent" value="11"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="40"/>
+                        <prop name="PosY" value="845"/>
+                        <prop name="SizeX" value="125"/>
+                        <prop name="SizeY" value="71"/>
+                        <prop name="StyleSet" value="0"/>
+                        <prop name="NextFocusedWidget" value="0"/>
+                        <prop name="MaxStringLength" value="20"/>
+                        <prop name="AutomaticFocusMotion" value="A661_FALSE"/>
+                        <prop name="Alignment" value="A661_BOTTOM_CENTER"/>
+                        <prop name="LabelString" value="Test"/>
+                    </model>
+                </a661_widget>
+                <a661_widget name="edit_box_text_15" type="A661_EDIT_BOX_TEXT">
+                    <model>
+                        <prop name="WidgetIdent" value="15"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="340"/>
+                        <prop name="PosY" value="844"/>
+                        <prop name="SizeX" value="176"/>
+                        <prop name="SizeY" value="71"/>
+                        <prop name="StyleSet" value="0"/>
+                        <prop name="NextFocusedWidget" value="0"/>
+                        <prop name="StartCursorPos" value="0"/>
+                        <prop name="MaxStringLength" value="20"/>
+                        <prop name="AutomaticFocusMotion" value="A661_FALSE"/>
+                        <prop name="ReportAllChanges" value="A661_EDB_CHANGE_CONFIRMED"/>
+                        <prop name="Alignment" value="A661_BOTTOM_CENTER"/>
+                        <prop name="LabelString" value="edit_box_text_15"/>
+                    </model>
+                </a661_widget>
+                <a661_widget name="maphorz_9" type="A661_MAPHORZ">
+                    <model>
+                        <prop name="WidgetIdent" value="9"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="42"/>
+                        <prop name="PosY" value="35"/>
+                        <prop name="SizeX" value="479"/>
+                        <prop name="SizeY" value="762"/>
+                        <prop name="ScreenReferencePointX" value="0"/>
+                        <prop name="ScreenReferencePointY" value="0"/>
+                        <prop name="Range" value="0.0"/>
+                        <prop name="ScreenRange" value="0"/>
+                        <prop name="ProjectionType" value="0"/>
+                        <prop name="ProjectionReferencePointLatitude" value="0.0"/>
+                        <prop name="ProjectionReferencePointLongitude" value="0.0"/>
+                        <prop name="Orientation" value="0.0"/>
+                        <prop name="AircraftOrientation" value="0.0"/>
+                        <prop name="AircraftLatitude" value="38"/>
+                        <prop name="AircraftLongitude" value="32"/>
+                        <prop name="MapSynchronizationNumber" value="0"/>
+                    </model>
+                </a661_widget>
+                <a661_widget name="combo_box_13" type="A661_COMBO_BOX">
+                    <model>
+                        <prop name="WidgetIdent" value="13"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="198"/>
+                        <prop name="PosY" value="844"/>
+                        <prop name="SizeX" value="117"/>
+                        <prop name="SizeY" value="71"/>
+                        <prop name="SelectingAreaWidth" value="117"/>
+                        <prop name="SelectingAreaHeight" value="71"/>
+                        <prop name="StyleSet" value="0"/>
+                        <prop name="NextFocusedWidget" value="0"/>
+                        <prop name="MaxNumberOfEntries" value="20"/>
+                        <prop name="NumberOfEntries" value="3"/>
+                        <prop name="SelectedEntry" value="1"/>
+                        <prop name="MaxStringLength" value="20"/>
+                        <prop name="OpeningEntry" value="1"/>
+                        <prop name="Alignment" value="A661_BOTTOM_CENTER"/>
+                        <prop name="OpeningMode" value="A661_OPEN_UP"/>
+                        <prop name="AutomaticFocusMotion" value="A661_FALSE"/>
+                        <arrayprop name="EntryList">
+                            <entry value="ONE"/>
+                            <entry value="TWO"/>
+                            <entry value="THREE"/>
+                        </arrayprop>
+                    </model>
+                </a661_widget>
+            </a661_widget>
+            <a661_widget name="horizontal_situation" type="A661_USER_WIDGET_HSI">
+                <model>
+                    <prop name="WidgetIdent" value="3"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="51"/>
+                    <prop name="PosY" value="29"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="Heading" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="adi" type="A661_USER_WIDGET_ADI">
+                <model>
+                    <prop name="WidgetIdent" value="6"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="954"/>
+                    <prop name="PosY" value="29"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="Roll" value="0"/>
+                    <prop name="Pitch" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="pfd" type="A661_USER_WIDGET_PFD">
+                <model>
+                    <prop name="WidgetIdent" value="7"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="401"/>
+                    <prop name="PosY" value="506"/>
+                    <prop name="SizeX" value="515"/>
+                    <prop name="SizeY" value="515"/>
+                    <prop name="Roll" value="0"/>
+                    <prop name="Pitch" value="0"/>
+                    <prop name="SlipSkid" value="0"/>
+                    <prop name="TurnRate" value="0"/>
+                    <prop name="DevH" value="0"/>
+                    <prop name="DevV" value="0"/>
+                    <prop name="Heading" value="0"/>
+                    <prop name="AirSpeed" value="0"/>
+                    <prop name="MachNo" value="0"/>
+                    <prop name="Altitude" value="0"/>
+                    <prop name="Pressure" value="0"/>
+                    <prop name="ClimbRate" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+                <a661_widget name="toggle_button_2" type="A661_TOGGLE_BUTTON">
+                    <model>
+                        <prop name="WidgetIdent" value="12"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="156"/>
+                        <prop name="PosY" value="435"/>
+                        <prop name="SizeX" value="67"/>
+                        <prop name="SizeY" value="58"/>
+                        <prop name="StyleSet" value="0"/>
+                        <prop name="NextFocusedWidget" value="0"/>
+                        <prop name="MaxStringLength" value="20.00"/>
+                        <prop name="InnerState" value="A661_UNSELECTED"/>
+                        <prop name="AlternateFlag" value="A661_FALSE"/>
+                        <prop name="AutomaticFocusMotion" value="A661_FALSE"/>
+                        <prop name="Alignment" value="A661_BOTTOM_CENTER"/>
+                        <prop name="String" value="OFF"/>
+                        <prop name="AlternateString" value="0"/>
+                        <prop name="EntryValidation" value="0"/>
+                    </model>
+                </a661_widget>
+                <a661_widget name="toggle_button_1" type="A661_TOGGLE_BUTTON">
+                    <model>
+                        <prop name="WidgetIdent" value="10"/>
+                        <prop name="Enable" value="A661_TRUE"/>
+                        <prop name="Visible" value="A661_TRUE"/>
+                        <prop name="PosX" value="296"/>
+                        <prop name="PosY" value="435"/>
+                        <prop name="SizeX" value="67"/>
+                        <prop name="SizeY" value="58"/>
+                        <prop name="StyleSet" value="0"/>
+                        <prop name="NextFocusedWidget" value="0"/>
+                        <prop name="MaxStringLength" value="20.00"/>
+                        <prop name="InnerState" value="A661_UNSELECTED"/>
+                        <prop name="AlternateFlag" value="A661_FALSE"/>
+                        <prop name="AutomaticFocusMotion" value="A661_FALSE"/>
+                        <prop name="Alignment" value="A661_BOTTOM_CENTER"/>
+                        <prop name="String" value="OFF"/>
+                        <prop name="AlternateString" value="0"/>
+                        <prop name="EntryValidation" value="0"/>
+                    </model>
+                </a661_widget>
+            </a661_widget>
+            <a661_widget name="altimeter" type="A661_USER_WIDGET_ALT">
+                <model>
+                    <prop name="WidgetIdent" value="1"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="51"/>
+                    <prop name="PosY" value="691"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="Altitude" value="0"/>
+                    <prop name="Pressure" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+            <a661_widget name="vertical_speed" type="A661_USER_WIDGET_VSI">
+                <model>
+                    <prop name="WidgetIdent" value="5"/>
+                    <prop name="Enable" value="A661_TRUE"/>
+                    <prop name="Visible" value="A661_TRUE"/>
+                    <prop name="PosX" value="954"/>
+                    <prop name="PosY" value="363"/>
+                    <prop name="SizeX" value="325"/>
+                    <prop name="SizeY" value="325"/>
+                    <prop name="ClimbRate" value="0"/>
+                    <prop name="StyleSet" value="0"/>
+                </model>
+            </a661_widget>
+        </a661_widget>
+    </a661_layer>
+</a661_df>
